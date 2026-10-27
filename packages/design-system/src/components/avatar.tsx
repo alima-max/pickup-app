@@ -16,7 +16,7 @@ function Avatar({
       data-slot="avatar"
       data-size={size}
       className={cn(
-        "group/avatar relative flex size-control shrink-0 rounded-full select-none data-[size=compact]:size-control-compact",
+        "group/avatar relative flex size-control shrink-0 overflow-hidden rounded-full select-none data-[size=compact]:size-control-compact",
         className
       )}
       {...props}

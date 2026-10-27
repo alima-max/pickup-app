@@ -3,14 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#deedf2" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#1a1f22" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#deedf2" />
     <meta name="description" content="Buy and sell secondhand nearby. Choose delivery and a neighbor brings it to you." />
     <title>Pickup — Bengaluru</title>
-    <link rel="icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="128x128" href="/favicon.png" />
     <script>
-      (function(){var dark=window.matchMedia("(prefers-color-scheme: dark)").matches;document.documentElement.classList.toggle("dark",dark);document.documentElement.style.colorScheme=dark?"dark":"light"})();
+      (function(){document.documentElement.classList.remove("dark");document.documentElement.style.colorScheme="light"})();
     </script>
   </head>
   <body class="relative flex h-dvh flex-col overflow-hidden bg-background text-foreground">

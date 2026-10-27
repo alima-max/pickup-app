@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "@figma-demos/pickup-design-system/tailwind.css";
+@import "./styles/chrome.css";
+@import "./styles/map.css";
+
+/* The app compiles the package's source; skip its build output, which only installed copies need. */
+@source not "../../packages/design-system/dist";
+
+@layer base {
+  canvas:focus,
+  canvas:focus-visible {
+    outline: none;
+  }
+}

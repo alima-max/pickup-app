@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "componentName": "ProgressIndicator",
+    "filePath": "packages/design-system/src/components/progress-indicator.tsx"
+  },
+  "codeProperties": {
+    "label": {
+      "type": "string",
+      "name": "Label",
+      "defaultValue": "Loading"
+    }
+  }
+}
