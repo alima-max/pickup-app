@@ -1,0 +1,47 @@
+{
+  "name": "pickup-app",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "start": "vite preview",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit && npm run typecheck -w @figma-demos/pickup-design-system",
+    "figma:connect": "figma connect publish",
+    "postinstall": "node scripts/copy-maplibre-worker.mjs",
+    "shots": "node scripts/screenshot.mjs",
+    "flow": "node scripts/flow.mjs",
+    "deploy": "node scripts/deploy-figma.mjs production",
+    "deploy:staging": "node scripts/deploy-figma.mjs staging",
+    "deploy:production": "node scripts/deploy-figma.mjs production"
+  },
+  "dependencies": {
+    "@figma-demos/pickup-design-system": "*",
+    "@heroicons/react": "^2.2.0",
+    "maplibre-gl": "^6.9.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "zustand": "^5.0.15",
+    "react-router-dom": "^7.9.5"
+  },
+  "devDependencies": {
+    "@figma/code-connect": "^2.0.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "playwright": "^1.62.1",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "@vitejs/plugin-react": "^5.0.4",
+    "vite": "^7.1.9",
+    "@eslint/js": "^9.39.1",
+    "typescript-eslint": "^8.46.2",
+    "eslint-plugin-react-hooks": "^5.2.0"
+  }
+}

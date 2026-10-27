@@ -1,0 +1,53 @@
+/*
+ * Pickup design system for Tailwind CSS v4 apps. Import it after Tailwind:
+ *
+ *   @import "tailwindcss";
+ *   @import "@figma-demos/pickup-design-system/tailwind.css";
+ *
+ * Apps without Tailwind import the prebuilt @figma-demos/pickup-design-system/styles.css instead.
+ */
+
+@import "tw-animate-css";
+@import "./shadcn.css";
+@import "./tokens/index.css";
+
+/* Tailwind skips node_modules, so register the compiled components as a class source. */
+@source "../dist/*.js";
+
+@custom-variant dark (&:is(.dark *));
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  /* Kill the browser's blue focus ring. Keyboard focus gets a 3px ring-colored
+     outline that follows the element's radius — same weight as form controls.
+     DS components that already use `outline-none` + `ring-3` keep that treatment. */
+  :focus {
+    outline: none;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 0;
+  }
+
+  /* Base type lives on body so the root keeps a 16px rem basis for Tailwind sizing. */
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-special);
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.25rem;
+    letter-spacing: 0;
+  }
+}

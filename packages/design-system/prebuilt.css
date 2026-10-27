@@ -1,0 +1,3 @@
+/* Build entry for dist/styles.css, the compiled stylesheet for apps without Tailwind. Not published. */
+@import "tailwindcss" source(none);
+@import "./css/tailwind.css";

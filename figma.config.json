@@ -1,0 +1,10 @@
+{
+  "codeConnect": {
+    "parser": "react",
+    "include": ["packages/design-system/figma/**/*.figma.ts"],
+    "label": "React",
+    "importPaths": {
+      "packages/design-system/src/**": "@figma-demos/pickup-design-system"
+    }
+  }
+}
