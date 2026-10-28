@@ -18,7 +18,7 @@ import {
 } from "@figma-demos/pickup-design-system";
 
 import { ConditionBadge } from "@/components/condition-badge";
-import { ItemImage } from "@/components/item-image";
+import { ProductImageReveal } from "@/components/product-image-reveal";
 import { PinMap } from "@/components/map";
 import { PageHeader } from "@/components/page-header";
 import { SaveButton } from "@/components/save-button";
@@ -71,7 +71,9 @@ export default function ItemPage() {
           className="relative aspect-square md:overflow-hidden md:rounded-xl"
           style={{ backgroundColor: item.backgroundColor }}
         >
-          <ItemImage
+          <ProductImageReveal
+            key={item.id}
+            backgroundColor={item.backgroundColor}
             src={item.images[0]}
             alt={item.title}
             fill

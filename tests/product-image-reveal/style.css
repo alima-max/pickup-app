@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+body { margin: 0; }
+.object-contain { object-fit: contain; }
+.p-8 { padding: 32px; }
+#badge { position: absolute; right: 0; bottom: 0; }
