@@ -543,7 +543,7 @@ const SEEDED_ITEMS: Item[] = [
     condition: "Excellent",
     description:
       "Black square Braun with the yellow second hand and the green alarm hand. Quartz, takes one AA, alarm actually buzzes. Case has no cracks, face is clean. The object that makes a nightstand look designed. Keeps time within reason.",
-    images: ["/items/braun-alarm-clock.png"],
+    images: ["/items/technics-sl-1200-mk2.png"],
     backgroundColor: "#f1feba",
     seller: SELLERS.cal,
     location: { lat: 12.9784, lng: 77.6408, neighborhood: "Indiranagar" },
