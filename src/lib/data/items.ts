@@ -536,18 +536,18 @@ const SEEDED_ITEMS: Item[] = [
     status: "active",
   },
   {
-    id: "braun-alarm-clock",
-    title: "Braun ABW30 Alarm Clock",
-    price: 42,
-    category: "Trinkets",
+    id: "technics-sl-1200-mk2",
+    title: "Technics SL-1200 MK2 Turntable",
+    price: 780,
+    category: "Music Gear",
     condition: "Excellent",
     description:
-      "Black square Braun with the yellow second hand and the green alarm hand. Quartz, takes one AA, alarm actually buzzes. Case has no cracks, face is clean. The object that makes a nightstand look designed. Keeps time within reason.",
+      "Silver MK2 in genuinely clean shape. New feet, fresh pitch fader, platter spins dead on. Comes with a Shure cartridge already mounted and a spare slipmat. No dust cover, sadly.",
     images: ["/items/technics-sl-1200-mk2.png"],
     backgroundColor: "#f1feba",
     seller: SELLERS.cal,
     location: { lat: 12.9784, lng: 77.6408, neighborhood: "Indiranagar" },
-    size: "small",
+    size: "medium",
     deliveryAvailable: true,
     postedAt: daysAgo(2),
     status: "active",
@@ -742,7 +742,7 @@ export const ME: Seller = {
 
 /** Seeded listings attributed to the demo user, kept out of the buy-side feed. */
 const MY_LISTING_IDS: Record<string, "active" | "sold"> = {
-  "braun-alarm-clock": "active",
+  "technics-sl-1200-mk2": "active",
   "mustard-studio-mug": "active",
   "lime-watering-can": "sold",
   "silver-spiral-pendant": "sold",
